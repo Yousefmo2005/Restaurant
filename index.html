@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Delivery Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Left Sidebar -->
+        <nav class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-utensils"></i>
+            </div>
+            <ul class="nav-links">
+                <li class="active"><a href="#"><i class="fa-solid fa-house"></i></a></li>
+                <li><a href="#"><i class="fa-regular fa-user"></i></a></li>
+                <li><a href="#"><i class="fa-regular fa-heart"></i></a></li>
+                <li><a href="#"><i class="fa-regular fa-envelope"></i></a></li>
+                <li><a href="#"><i class="fa-solid fa-gear"></i></a></li>
+                <li><a href="#"><i class="fa-regular fa-circle-question"></i></a></li>
+            </ul>
+            <div class="logout">
+                <a href="#"><i class="fa-solid fa-arrow-right-from-bracket"></i></a>
+            </div>
+        </nav>
+        <!--النص-->
+        <main class="main-content">
+            <header class="top-header">
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search by food name / restaurant">
+                </div>
+                <div class="date-display">
+                    7th December 2019
+                </div>
+            </header>
+
+            <section class="promo-banner">
+                <div class="promo-text">
+                    <h2>Get free <strong>one large popcorn</strong> and <strong>one large fountain drink</strong> everytime you order over $30 or buy to rice bowl</h2>
+                </div>
+                <div class="promo-image">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3081/3081840.png" style="height: 150px;">
+                </div>
+            </section>
+
+            <section class="popular-section">
+                <div class="section-header">
+                    <h3>Popular this week</h3>
+                    <div class="sort-filter">
+                        Sort by <i class="fa-solid fa-caret-down"></i>
+                    </div>
+                </div>
+                <div class="food-grid">
+                    <!-- 1 -->
+                    <div class="food-card">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Rice Bowl">
+                        <div class="rating"><i class="fa-solid fa-star"></i> 4.7</div>
+                        <h4>Special rice bowl</h4>
+                        <div class="price">$4.77</div>
+                    </div>
+                    <!-- 2 -->
+                    <div class="food-card active">
+                        <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Chicken">
+                        <div class="rating"><i class="fa-solid fa-star"></i> 4.6</div>
+                        <h4>Chicken rice bowl</h4>
+                        <div class="price">$5.77</div>
+                    </div>
+                    <!-- 3 -->
+                    <div class="food-card">
+                        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Cake">
+                        <div class="rating"><i class="fa-solid fa-star"></i> 5.0</div>
+                        <h4>Banana pie cake</h4>
+                        <div class="price">$6.77</div>
+                    </div>
+                    <!-- 4 -->
+                    <div class="food-card">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Salad">
+                        <div class="rating"><i class="fa-solid fa-star"></i> 4.8</div>
+                        <h4>Special kacchi</h4>
+                        <div class="price">$7.77</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="restaurants-section">
+                <h3>Favourite restaurants</h3>
+                <div class="restaurant-grid">
+                    <!-- 1 -->
+                    <div class="restaurant-card">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Resto 1">
+                        <div class="resto-info">
+                            <h4>Artisan Restaurant</h4>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                            </div>
+                            <p>Kumarkhali, Sylhet</p>
+                        </div>
+                    </div>
+                    <!-- 2 -->
+                    <div class="restaurant-card">
+                        <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Resto 2">
+                        <div class="resto-info">
+                            <h4>Pritiraj Restaurant</h4>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                            <p>Zindabazar, Sylhet</p>
+                        </div>
+                    </div>
+                    <!-- 3 -->
+                    <div class="restaurant-card">
+                        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Resto 3">
+                        <div class="resto-info">
+                            <h4>Mod Grill Restaurant</h4>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                            </div>
+                            <p>Nayasarok, Sylhet</p>
+                        </div>
+                    </div>
+                    <!-- 4 -->
+                    <div class="restaurant-card">
+                        <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Resto 4">
+                        <div class="resto-info">
+                            <h4>Chillox Restaurant</h4>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p>Uposhohor, Sylhet</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Right Sidebar -->
+        <section class="right-sidebar">
+            <div class="user-profile">
+                <img src="صورة واتساب بتاريخ 2025-11-24 في 15.19.07_d7042b0c.jpg" >
+                <span>Yousef RM</span>
+            </div>
+
+            <div class="order-summary">
+                <div class="summary-header">
+                    <h3>Your order summary</h3>
+                    <a href="#" class="edit-link">Edit</a>
+                </div>
+
+                <div class="order-items">
+                    <div class="order-item">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&auto=format&fit=crop&w=50&q=80" alt="Food">
+                        <div class="item-details">
+                            <h4>Special rice bowl</h4>
+                            <span class="y">x 1</span>
+                        </div>
+                        <span class="price">$5.99</span>
+                    </div>
+                    <div class="order-item">
+                        <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?ixlib=rb-4.0.3&auto=format&fit=crop&w=50&q=80" alt="Food">
+                        <div class="item-details">
+                            <h4>Chicken fried rice</h4>
+                            <span class="y">x 1</span>
+                        </div>
+                        <span class="price">$4.99</span>
+                    </div>
+                    <div class="order-item">
+                        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&auto=format&fit=crop&w=50&q=80" alt="Food">
+                        <div class="item-details">
+                            <h4>Banana pie cake</h4>
+                            <span class="y">x 1</span>
+                        </div>
+                        <span class="price">$2.99</span>
+                    </div>
+                </div>
+
+                <div class="order-total">
+                    <div class="row">
+                        <span>free delivery</span>
+                        <span>$0.00</span>
+                    </div>
+                    <div class="row total">
+                        <span>Total:</span>
+                        <span>$11.97</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="delivery-address">
+                <h3>Your delivery address</h3>
+                <div class="address-card">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Uposohor, Sylhet.</span>
+                    <a href="#" class="edit-link">Edit</a>
+                </div>
+            </div>
+
+            <button class="checkout-btn">
+                Checkout <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </section>
+    </div>
+</body>
+</html>
